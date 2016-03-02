@@ -1,39 +1,41 @@
-Home Set Home
-Commands:
+# Home Set Home
+## Commands:
 
-/tp
-/tphere
+`/tp`
+`/tphere`
 
-/setspawn
-/spawn
+`/setspawn`
+`/spawn`
 
-/sethome
-/home
-/homes
-/delhome
+`/sethome`
+`/home`
+`/homes`
+`/delhome`
 
-/setwarp
-/warp
-/warps
-/delwarp
-Permissions:
+`/setwarp`
+`/warp`
+`/warps`
+`/delwarp`
 
-homesethome.tp
-homesethome.tphere
+## Permissions:
 
-homesethome.setspawn
-homesethome.spawn
+`homesethome.tp`
+`homesethome.tphere`
 
-homesethome.sethome
-homesethome.home
-homesethome.homes
-homesethome.delhome
+`homesethome.setspawn`
+`homesethome.spawn`
 
-homesethome.setwarp
-homesethome.warp
-homesethome.warps
-homesethome.delwarp
-Download link here OR http://homesethome.javaman.net42
+`homesethome.sethome`
+`homesethome.home`
+`homesethome.homes`
+`homesethome.delhome`
+
+`homesethome.setwarp`
+`homesethome.warp`
+`homesethome.warps`
+`homesethome.delwarp`
+
+Download link [here](http://homesethome.javaman.net) OR http://homesethome.javaman.net
 
 TheNewJavaman/GStuff
 
